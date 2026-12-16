@@ -13,8 +13,33 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-   title: "Shadan Saifi | Web Developer",
-  description: "Portfolio of Shadan Saifi: web apps built with Next.js, React and Tailwind CSS.",
+  metadataBase: new URL("https://shadan-saifi.vercel.app"),
+  title: "Shadan Saifi | Web Developer & AI Chatbot Builder for Businesses",
+  description:
+    "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+  openGraph: {
+    title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
+    description:
+      "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+    url: "/",
+    siteName: "Shadan Saifi",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Shadan Saifi portfolio preview",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
+    description:
+      "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
