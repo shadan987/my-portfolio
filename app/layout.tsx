@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://shadan-saifi.vercel.app"),
   title: "Shadan Saifi | Web Developer & AI Chatbot Builder for Businesses",
   description:
-    "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+    "I build fast websites and AI chatbots for businesses, so your customers get quick answers. Try the live Brew Bloom chatbot demo.",
   openGraph: {
     title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
     description:
-      "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+      "I build fast websites and AI chatbots for businesses, so your customers get quick answersfor businesses, so your customers get quick answers. Try. Try the live Brew Bloom chatbot demo.",
     url: "/",
     siteName: "Shadan Saifi",
     images: [
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
-    description:
-      "I build fast websites and AI chatbots for businesses. Try the live Brew Bloom chatbot demo.",
+        description:
+      "I build fast websites and AI chatbots for businesses, so your customers get quick answers. Try the live Brew Bloom chatbot demo.",
     images: ["/og-image.png"],
   },
 };
