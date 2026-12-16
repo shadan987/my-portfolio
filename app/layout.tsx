@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
     description:
-      "I build fast websites and AI chatbots for businesses, so your customers get quick answersfor businesses, so your customers get quick answers. Try. Try the live Brew Bloom chatbot demo.",
+      "I build fast websites and AI chatbots for businesses, so your customers get quick answers. Try the live Brew Bloom chatbot demo.",
     url: "/",
     siteName: "Shadan Saifi",
     images: [
