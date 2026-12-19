@@ -2,7 +2,10 @@ import { Italiana, Jost } from "next/font/google";
 
 const display = Italiana({ weight: "400", subsets: ["latin"] });
 const body = Jost({ subsets: ["latin"] });
-
+const chatbots = [
+  { name: "Brew Bloom", info: "Botpress, AI chatbot for a cafe", img: "/brew-bloom.jpg", url: "https://tinyurl.com/yptvv5zb" },
+  { name: "RedBot", info: "Botpress, lead capture chatbot", img: "/redbot.png", url: "https://tinyurl.com/yxw7pz68" },
+];
 const projects = [
   { name: "Study Timer", info: "Next.js, TypeScript, Tailwind", img: "study-timer", url: "https://study-timer-six-fawn.vercel.app" },
   { name: "Cardle", info: "Memory game in JavaScript", img: "cardle", url: "https://cardle-three.vercel.app" },
@@ -109,7 +112,27 @@ export default function Home() {
             ))}
           </div>
         </section>
-
+        {/* AI Chatbots */}
+        <section className="mt-16">
+          <h2 className={`${title} text-5xl text-[#007BA7]`}>AI Chatbots</h2>
+          <div className="mt-6 grid gap-5 md:grid-cols-2">
+            {chatbots.map((c) => (
+              <a
+                key={c.name}
+                href={c.url}
+                target="_blank"
+                rel="noreferrer"
+                className={`${card} block overflow-hidden transition hover:border-[#FF2D95]`}
+              >
+                <img src={c.img} alt={c.name} className="h-48 w-full object-cover" />
+                <div className="p-5">
+                  <h3 className={`${title} text-2xl`}>{c.name}</h3>
+                  <p className="mt-1 text-sm font-light opacity-70">{c.info}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
         {/* Skills */}
         <section className="mt-16">
           <h2 className={`${title} text-5xl text-[#FF2D95]`}>Skills</h2>
