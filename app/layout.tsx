@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Shadan Saifi",
     images: [
       {
-        url: "/og-image-v2.png",
+        url: "/og-image-v3.png",
         width: 1200,
         height: 630,
         alt: "Shadan Saifi portfolio preview",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Shadan Saifi | Web Developer & AI Chatbot Builder",
         description:
       "I build fast websites and AI chatbots for businesses, so your customers get quick answers. Try the live Brew Bloom chatbot demo.",
-    images: ["/og-image-v2.png"],
+    images: ["/og-image-v3.png"],
   },
 };
 
