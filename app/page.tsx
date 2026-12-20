@@ -52,9 +52,9 @@ export default function Home() {
             <div className="relative flex justify-center md:-mt-16">
               <div className="aspect-square w-72 overflow-hidden rounded-full border-4 border-[#007BA7] md:w-96">
                 <img
-                  src="/me.png"
+                  src="/me-bg-A.png"
                   alt="Shadan Saifi"
-                  className="h-full w-full scale-[1.25] object-cover object-[50%_80%]"
+                 className="h-full w-full scale-[1.05] object-cover object-center"
                 />
               </div>
             </div>
